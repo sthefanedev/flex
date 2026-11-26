@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <style>
+
+        *{
+            margin: 0px;
+            padding: 0px;
+            list-style: none;
+            font-family: sans-serif;
+        }
+
+        body{
+            background-color: black;
+        }
+
+        header{
+            height: 55px;
+            background-color: black;
+            padding-left: 25px;
+            padding-right: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            
+        }
+
+        .img-logo {
+            height: 55px;
+            width: auto;
+            display: block;
+
+        }
+
+        .conteudo {
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+
+        }
+
+        .conteudo h1 {
+            font-size: 3rem;
+            font-weight: 500;
+            margin-bottom: 35px;
+            text-align: center;
+            color: aliceblue;
+        }
+
+        .lista-perfis {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 28px;
+            margin-bottom: 45px;
+        }
+
+        .perfil {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+
+        }
+
+       .perfil p {
+            color: aliceblue;
+            font-size: 1em;
+        }
+
+        .quadrado {
+            width: 150px;
+            height: 150px;
+            border-radius: 4px;
+        }
+
+        .cor-1 {
+            background-color: brown;
+        }
+
+        .cor-2 {
+            background-color: rgb(22, 131, 150);
+        }
+
+        .cor-3 {
+            background-color: rgb(27, 241, 124);
+        }
+
+        .cor-4 {
+            background-color: rgb(197, 33, 129);
+        }
+        
+        .area-botao {
+            background-color: aliceblue;
+            justify-content: center;
+            display: flex;
+        }
+
+        .bt-gerenciar {
+           background-color: aliceblue;
+            border-color: white
+            padding: 10px 26px;
+        
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="netflix-logo.webp" alt="Logo da netflix" class="img-logo">
+    </header>
+    <div class="conteudo">
+        <h1>Quem está assistindo?</h1>
+
+        <div class="lista-perfis">
+            <div class="perfil">
+            <div class="quadrado cor-1"></div>
+            <p>parasite 1</p>
+        </div>
+
+        <div class="perfil">
+            <div class="quadrado cor-2"></div>
+            <p>parasite 2</p>
+        </div>
+        <div class="perfil">
+            <div class="quadrado cor-3"></div>
+            <p>parasite 3</p>
+        </div>
+        <div class="perfil">
+            <div class="quadrado cor-4"></div>
+            <p>parasite 4</p>
+        </div>
+
+        <div class="area-botao">
+            <button class="bt-gerenciar">Gerenciar Perfil</button>
+
+        </div>
+    
+</body>
+</html>
