@@ -9,8 +9,9 @@
         *{
             margin: 0px;
             padding: 0px;
-            list-style: none;
-            font-family: sans-serif;
+            color: aliceblue;
+            font: 1em sans-serif;
+            
         }
 
         body{
@@ -18,99 +19,90 @@
         }
 
         header{
-            height: 55px;
-            background-color: black;
-            padding-left: 25px;
-            padding-right: 25px;
             display: flex;
-            align-items: center;
             justify-content: flex-start;
+        }
+
+        .main{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 500px;
+            margin-bottom: 35px;
+            text-align: center;
+            }
+
+        .img-logo{
+            height: 100px;
+        }
+
+        p {
+            margin-top: 10px;
+        }
+
+
+
+        .bloco1{
+            height: 150px;
+            width: 120px;
+            background-color: aquamarine;
+            border-radius: 10px;
+        }
+
+        .bloco2{
+            background-color: violet;
+            height: 150px;
+            width: 120px;
+            border-radius: 10px;
+        }
+
+        .bloco3{
+            background-color:teal;
+            height: 150px;
+            width: 120px;
+            border-radius: 10px;
+        }
+
+        .bloco4{
+            background-color:slateblue;
+            height: 150px;
+            width: 120px;
+            border-radius: 10px;
+        }
+
+
+
+
+        #carrosel{
+            display: flex;
+            flex-direction:row;
+            gap: 24px;
+            justify-content: center;
+        }
+
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+
+        }
+
+        #gerenciar{
+            background-color: aliceblue;
+            padding: 10px;
+            border-radius: 10px;
             
         }
 
-        .img-logo {
-            height: 55px;
-            width: auto;
-            display: block;
-
+        #gerenciar p{
+         color: black;
         }
-
-        .conteudo {
-            height: auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-
-        }
-
-        .conteudo h1 {
-            font-size: 3rem;
-            font-weight: 500;
-            margin-bottom: 35px;
-            text-align: center;
-            color: aliceblue;
-        }
-
-        .lista-perfis {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 28px;
-            margin-bottom: 45px;
-        }
-
-        .perfil {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 12px;
-
-        }
-
-       .perfil p {
-            color: aliceblue;
-            font-size: 1em;
-        }
-
-        .quadrado {
-            width: 150px;
-            height: 150px;
-            border-radius: 4px;
-        }
-
-        .cor-1 {
-            background-color: brown;
-        }
-
-        .cor-2 {
-            background-color: rgb(22, 131, 150);
-        }
-
-        .cor-3 {
-            background-color: rgb(27, 241, 124);
-        }
-
-        .cor-4 {
-            background-color: rgb(197, 33, 129);
-        }
-        
-        .area-botao {
-            background-color: aliceblue;
-            justify-content: center;
-            display: flex;
-        }
-
-        .bt-gerenciar {
-           background-color: aliceblue;
-            border-color: white
-            padding: 10px 26px;
-        
-
-        }
-
 
     </style>
 </head>
@@ -118,32 +110,37 @@
     <header>
         <img src="netflix-logo.webp" alt="Logo da netflix" class="img-logo">
     </header>
+    <main>
     <div class="conteudo">
         <h1>Quem está assistindo?</h1>
+        <section id="carrosel">
+            <div class="card">
+                <div class="bloco1"></div>
+                    <p>Profile 1</p>
+            </div>
 
-        <div class="lista-perfis">
-            <div class="perfil">
-            <div class="quadrado cor-1"></div>
-            <p>parasite 1</p>
+            <div class="card">
+                <div class="bloco2"></div>
+                <p>Profile 2</p>
+            </div>
+
+            <div class="card">
+                <div class="bloco3"></div>
+                <p>Profile 3</p>
+            </div>
+
+            <div class="card">
+                <div class="bloco4"></div>
+                <p>Profile 4</p>
+            </div>
+
+        </section>
+
+        <div id="gerenciar">
+            <p>Gereniar perfil</p>
         </div>
 
-        <div class="perfil">
-            <div class="quadrado cor-2"></div>
-            <p>parasite 2</p>
-        </div>
-        <div class="perfil">
-            <div class="quadrado cor-3"></div>
-            <p>parasite 3</p>
-        </div>
-        <div class="perfil">
-            <div class="quadrado cor-4"></div>
-            <p>parasite 4</p>
-        </div>
 
-        <div class="area-botao">
-            <button class="bt-gerenciar">Gerenciar Perfil</button>
-
-        </div>
-    
+    </main>
 </body>
 </html>
